@@ -29,3 +29,5 @@
 **$git reset --hard "id"** ritorna commit selezionato senza possibilità di tornare a tutti quelli che sono tra quello di partenza a quello in cui si è tornati
 
 _procedura per recuperare un file cancellato/modificato_ di cui si è fatto git add $git status dovrebbe comparire in rosso una scritta che indica il file che è stato cancellato/modificato $git checkout -- "nome del file" ricrea il file com'era al momento dell'add
+
+(Per tale guida si ringraziano i ragazzi di Leaf)
