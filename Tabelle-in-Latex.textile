@@ -1,4 +1,4 @@
-Assicurarsi di avere i seguenti comandi in package.tex:
+Assicurarsi di avere, nel proprio ramo, i seguenti comandi in latex/package.tex:
 \definecolor{pari}{HTML}{E1F5FE}
 \definecolor{dispari}{HTML}{FAFAFA}
 
